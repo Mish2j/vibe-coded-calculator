@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #1e1e2f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #ffffff;
+}
+
+.calculator {
+  background: #2e2e3e;
+  padding: 20px;
+  border-radius: 12px;
+  width: 360px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+.display {
+  width: 100%;
+  padding: 12px;
+  font-size: 20px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+  text-align: right;
+  color: #000000;
+  background: #ffffff;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+button {
+  padding: 15px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #4e4e6e;
+  color: #ffffff;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #6e6e9e;
+}
+
+.operator {
+  background: #ff9500;
+}
+
+.operator:hover {
+  background: #ffa733;
+}
+
+.wide {
+  grid-column: span 2;
+}
+
+.mode {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.result-text {
+  color: #00ff00;
+  font-weight: bold;
+}
+
+.openai-key input {
+  width: 100%;
+  margin-top: 5px;
+  padding: 6px;
+  border-radius: 6px;
+  border: none;
+}
+
+.log {
+  margin-top: 10px;
+  max-height: 100px;
+  overflow-y: auto;
+  font-size: 12px;
+  border-top: 1px dashed #999;
+  padding-top: 5px;
+  color: #cccccc;
+}

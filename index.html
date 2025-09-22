@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite App</title>
+  </head>
+  <body>
+    <div class="calculator">
+      <input
+        type="text"
+        id="display"
+        class="display"
+        placeholder="Enter expression"
+      />
+
+      <div class="mode">
+        <label
+          ><input type="radio" name="mode" value="local" checked /> Local
+          eval</label
+        >
+        <label
+          ><input type="radio" name="mode" value="openai" /> OpenAI eval</label
+        >
+        <span class="result-text" id="result">Result: —</span>
+      </div>
+
+      <div class="buttons">
+        <!-- Digits & operators -->
+        <button data-value="7">7</button>
+        <button data-value="8">8</button>
+        <button data-value="9">9</button>
+        <button data-value="/">÷</button>
+
+        <button data-value="4">4</button>
+        <button data-value="5">5</button>
+        <button data-value="6">6</button>
+        <button data-value="*">×</button>
+
+        <button data-value="1">1</button>
+        <button data-value="2">2</button>
+        <button data-value="3">3</button>
+        <button data-value="-">−</button>
+
+        <button data-value="0" class="wide">0</button>
+        <button data-value=".">.</button>
+        <button data-value="+">+</button>
+
+        <button data-value="(">(</button>
+        <button data-value=")">)</button>
+        <button data-value="^">^</button>
+        <button id="clearBtn" class="operator">C</button>
+
+        <button data-value="sin(">sin</button>
+        <button data-value="cos(">cos</button>
+        <button data-value="tan(">tan</button>
+        <button data-value="log(">log</button>
+
+        <button data-value="exp(">exp</button>
+        <button data-value="pow(">pow</button>
+        <button data-value="PI">π</button>
+        <button id="equalsBtn" class="operator">=</button>
+      </div>
+
+      <div class="openai-key">
+        OpenAI API key (optional):
+        <input type="text" id="apiKey" placeholder="sk-..." />
+      </div>
+
+      <div class="log" id="log"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
